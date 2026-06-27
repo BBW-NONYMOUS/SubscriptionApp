@@ -26,7 +26,6 @@ const Home = () => {
           <SafeAreaView className='flex-1 bg-background p-5'>
 
                <View className='flex-1'>
-                    <ListHeader title="All Subcription" />
                     <FlatList
                          ListHeaderComponent={() => (
                               <>
